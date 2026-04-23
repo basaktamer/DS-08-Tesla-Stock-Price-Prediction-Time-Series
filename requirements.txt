@@ -1,0 +1,17 @@
+# Data Manipulation & Fetching
+pandas
+numpy
+yfinance
+
+# Visualizations
+matplotlib
+seaborn
+plotly
+
+# Time Series Modeling
+prophet
+statsmodels
+scikit-learn
+
+# Web Application
+streamlit
